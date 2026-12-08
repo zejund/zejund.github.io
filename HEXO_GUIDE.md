@@ -84,7 +84,7 @@ git push origin hexo
 Or create the file manually:
 
 ```
-source/superteam/index.md  →  https://crysple.github.io/superteam/
+source/superteam/index.md  →  https://zejund.github.io/superteam/
 ```
 
 ## Useful Commands
@@ -103,7 +103,7 @@ source/superteam/index.md  →  https://crysple.github.io/superteam/
 
 Main config: `_config.yml`
 - `title`, `subtitle`, `author` — site identity
-- `url` — set to `https://crysple.github.io` for proper links
+- `url` — set to `https://zejund.github.io` for proper links
 - `theme: next` — uses NexT theme in `themes/next/`
 - `deploy.repo` — GitHub repo SSH URL
 - `deploy.branch: master` — deploys to master branch
